@@ -92,7 +92,7 @@ ParseSetDate(char *szFilename)
     // cppcheck-suppress knownConditionTrueFalse
     if (matchdate == NULL) {
         if (g_stat(szFilename, &filestat) == 0) {
-            matchdate = localtime((time_t *) & filestat.st_mtime);
+            matchdate = localtime(&filestat.st_mtime);
         }
     }
 
@@ -432,7 +432,7 @@ ImportJF(FILE * fp, char *UNUSED(szFileName))
         pmr->anDice[0] = anDice[0];
         pmr->anDice[1] = anDice[1];
         pmr->lt = LUCK_NONE;
-        pmr->rLuck = (float) ERR_VAL;
+        pmr->rLuck = ERR_VAL;
         AddMoveRecord(pmr);
     }
 

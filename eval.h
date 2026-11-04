@@ -277,7 +277,7 @@ typedef struct {
 
 extern int fInterrupt;
 extern cubeinfo ciCubeless;
-extern const char *aszEvalType[(int) EVAL_ROLLOUT + 1];
+extern const char *aszEvalType[EVAL_ROLLOUT + 1];
 
 extern bearoffcontext *pbc1;
 extern bearoffcontext *pbc2;
